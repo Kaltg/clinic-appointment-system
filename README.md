@@ -1,7 +1,6 @@
 # Clinic Appointment & Patient Record System
 
-A full‑stack Java Spring Boot application that provides a comprehensive **clinic appointment and patient record management** solution.
-
+The Clinic Appointment & Patient Record System is a web‑based healthcare management application developed using Spring Boot. The system allows patients to book appointments, doctors to manage medical records and prescriptions, and administrators to manage users and system operations securely through JWT‑based authentication and role‑based access control.
 ## Features
 - **Appointment Scheduling** – create, view, and manage patient appointments.
 - **Doctor & Patient Management** – CRUD operations for doctors, patients, and medical records.
